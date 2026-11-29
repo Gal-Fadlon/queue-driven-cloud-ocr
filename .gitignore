@@ -1,0 +1,5 @@
+target/
+.idea/
+*.iml
+deployment.properties
+.DS_Store

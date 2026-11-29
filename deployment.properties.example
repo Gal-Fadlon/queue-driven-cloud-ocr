@@ -1,0 +1,3 @@
+bucket=your-dedicated-ocr-bucket
+ami=your-ami-id
+instanceProfile=your-ec2-instance-profile
