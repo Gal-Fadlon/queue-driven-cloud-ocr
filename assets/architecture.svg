@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="400" viewBox="0 0 860 400" role="img" aria-labelledby="title desc"><title id="title">One manifest, many independent image tasks</title><desc id="desc">Time runs downward through the client, S3, manager and worker pool. Queue messages carry references and replies.</desc>
+<rect x="0" y="0" width="860" height="400" rx="0" fill="#fafaf6" stroke="none"/>
+<path d="M26,68 L834,68" fill="none" stroke="#c6d4d2" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="26" y="45" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="650" fill="#172d35" text-anchor="start">One manifest, many independent image tasks</text>
+<rect x="21" y="85" width="128" height="37" rx="7" fill="#dceee6" stroke="none"/>
+<text x="85.0" y="108.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">Local client</text>
+<path d="M85,122 L85,371" fill="none" stroke="#c6d4d2" stroke-width="2" stroke-dasharray="5 5"/>
+<rect x="226" y="85" width="128" height="37" rx="7" fill="#e1ebf7" stroke="none"/>
+<text x="290.0" y="108.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#28558a" text-anchor="middle">S3 objects</text>
+<path d="M290,122 L290,371" fill="none" stroke="#c6d4d2" stroke-width="2" stroke-dasharray="5 5"/>
+<rect x="431" y="85" width="128" height="37" rx="7" fill="#dceee6" stroke="none"/>
+<text x="495.0" y="108.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">EC2 manager</text>
+<path d="M495,122 L495,371" fill="none" stroke="#c6d4d2" stroke-width="2" stroke-dasharray="5 5"/>
+<rect x="703" y="85" width="128" height="37" rx="7" fill="#dceee6" stroke="none"/>
+<text x="767.0" y="108.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">Worker pool</text>
+<path d="M767,122 L767,371" fill="none" stroke="#c6d4d2" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="187.5" y="148" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#28558a" text-anchor="middle">Upload URL manifest</text>
+<polyline points="85.00,156.00 290.00,156.00" fill="none" stroke="#28558a" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="290.00,156.00 282.00,152.00 282.00,160.00" fill="#28558a"/>
+<text x="290.0" y="185" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#08685f" text-anchor="middle">SQS · job ID and manifest key</text>
+<polyline points="85.00,193.00 495.00,193.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="495.00,193.00 487.00,189.00 487.00,197.00" fill="#08685f"/>
+<text x="392.5" y="219" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#28558a" text-anchor="middle">Read manifest</text>
+<polyline points="290.00,227.00 495.00,227.00" fill="none" stroke="#28558a" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="495.00,227.00 487.00,223.00 487.00,231.00" fill="#28558a"/>
+<text x="631.0" y="243" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#08685f" text-anchor="middle">SQS · one indexed URL per task</text>
+<polyline points="495.00,251.00 767.00,251.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="767.00,251.00 759.00,247.00 759.00,255.00" fill="#08685f"/>
+<text x="631.0" y="281" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#08685f" text-anchor="middle">SQS · image URL, text and index</text>
+<polyline points="767.00,289.00 495.00,289.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="495.00,289.00 503.00,293.00 503.00,285.00" fill="#08685f"/>
+<text x="392.5" y="314" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#28558a" text-anchor="middle">Write result object</text>
+<polyline points="495.00,322.00 290.00,322.00" fill="none" stroke="#28558a" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="290.00,322.00 298.00,326.00 298.00,318.00" fill="#28558a"/>
+<text x="290.0" y="346" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#08685f" text-anchor="middle">SQS · send result key to this client</text>
+<polyline points="495.00,354.00 85.00,354.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="85.00,354.00 93.00,358.00 93.00,350.00" fill="#08685f"/>
+<text x="187.5" y="377" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#28558a" text-anchor="middle">Read result for HTML</text>
+<polyline points="290.00,385.00 85.00,385.00" fill="none" stroke="#28558a" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="85.00,385.00 93.00,389.00 93.00,381.00" fill="#28558a"/>
+</svg>
